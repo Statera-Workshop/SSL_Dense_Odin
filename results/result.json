@@ -1,0 +1,17 @@
+{
+ "name": "sslb_odin",
+ "group": "SSL_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, probe above random-init",
+ "metric": "seg-probe val mIoU (19 classes)",
+ "value": 0.2292,
+ "chance": 0.1503,
+ "first10_loss": 0.31745,
+ "last10_loss": 0.09532,
+ "gpu_h": 0.045,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-31 13:37",
+ "notes": "Odin (Henaff et al. 2022): object discovery - k-means (8) of the momentum network's full-frame feature map gives the masks, then the DetCon objective on the mask-pooled features of both views; pre-training 4000 steps x 32; probe 1500 steps, 5027 train / 2981 val frames; seed 777"
+}
